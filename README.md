@@ -3,10 +3,6 @@
 ## Project Overview
 This project is an interactive Mobile Sales Analysis Dashboard developed using Microsoft Power BI. It provides insights into mobile sales performance, customer ratings, payment methods, mobile models, and sales trends.
 
-## Dashboard Preview
-
-![Mobile Sales Dashboard]([Screenshots/Mobile_Sales_Dashboard.png](https://github.com/nishantganorkar/Mobile-Sales-Analysis-Power-BI/blob/main/Mobile_Sales_Dashboard.png))
-
 ## Dashboard Features
 
 - **Sales Overview:** Total sales, total quantity, transactions, and average ratings.
