@@ -5,7 +5,7 @@ This project is an interactive Mobile Sales Analysis Dashboard developed using M
 
 ## Dashboard Preview
 
-![Mobile Sales Dashboard](Screenshots/Mobile_Sales_Dashboard.png)
+![Mobile Sales Dashboard]([Screenshots/Mobile_Sales_Dashboard.png](https://github.com/nishantganorkar/Mobile-Sales-Analysis-Power-BI/blob/main/Mobile_Sales_Dashboard.png))
 
 ## Dashboard Features
 
